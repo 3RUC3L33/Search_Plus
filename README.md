@@ -34,7 +34,7 @@
 
 ## Installation
 
-1. Go to the [**Releases**](https://github.com/3RUC3L33/Search_Plus/Releases) page.
+1. Go to the [**Releases**](https://github.com/3RUC3L33/Search_Plus/releases) page.
 2. Download the latest **`SearchPlus_Setup.exe`** installer.
 3. Run the installer and launch **Search+**.
 
