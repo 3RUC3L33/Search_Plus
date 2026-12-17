@@ -1,5 +1,6 @@
+<a id="english"></a>
 <p align="right">
-  <a href="README.md">🇺🇸 <b>English</b></a> &nbsp;|&nbsp; <a href="README.fa.md">🇮🇷 <b>فارسی</b></a>
+  <a href="#english">🇺🇸 <b>English</b></a> &nbsp;|&nbsp; <a href="#persian">🇮🇷 <b>فارسی</b></a>
 </p>
 
 # Search+
