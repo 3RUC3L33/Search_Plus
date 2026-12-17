@@ -12,7 +12,7 @@
 
 ### Thumbnail Grid & Live Media Previews
 
-[https://github.com/3RUC3L33/Search_Plus/blob/main/assets/Images.mp4]
+[![Watch Thumbnail Grid Demo](assets/search-english-details.png)](https://github.com)
 
 ---
 
