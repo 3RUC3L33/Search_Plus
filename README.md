@@ -1,4 +1,3 @@
-
 Search+
 
 Search+ is an ultra-fast, lightweight Windows file search utility written in Rust (~30–80 MB idle/tray RAM footprint across 1M+ files, ~170 MB active). Powered by direct NTFS Master File Table (MFT) indexing, fast FAT32/exFAT directory scanning, and a hardware-accelerated Fluent Glass UI, it searches millions of files instantaneously with live media previews and deep customization.
@@ -8,7 +7,7 @@ Persian (RTL) Interface	Settings & Appearance Tabs
 
 Thumbnail Grid & Live Media Previews
 
-https://github.com/user-attachments/assets/PASTE_YOUR_VIDEO_ID_HERE
+https://github.com/3RUC3L33/Search_Plus/raw/main/assets/Images.mp4
 
 Key Features
 
