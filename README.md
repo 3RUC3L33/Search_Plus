@@ -48,7 +48,7 @@ https://github.com/user-attachments/assets/98166232-f0da-49d2-b548-23ea29d5dc24
 
 ## Installation
 
-1. Go to the [**Releases**](https://github.com) page.
+1. Go to the [**Releases**](https://github.com/3RUC3L33/Search_Plus/releases) page.
 2. Download the latest **`Search+_Setup.exe`** installer.
 3. Run the installer and launch **Search+**.
 
@@ -137,7 +137,7 @@ https://github.com/user-attachments/assets/98166232-f0da-49d2-b548-23ea29d5dc24
 
 ## نصب برنامه
 
-1. وارد صفحه [**Releases (انتشارها)**](https://github.com) شوید.
+1. وارد صفحه [**Releases (انتشارها)**](https://github.com/3RUC3L33/Search_Plus/releases) شوید.
 2. آخرین نسخه فایل نصبی **`Search+_Setup.exe`** را دانلود کنید.
 3. فایل نصبی را اجرا کرده و **+Search** را باز کنید.
 
