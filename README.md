@@ -75,16 +75,22 @@ https://github.com/user-attachments/assets/98166232-f0da-49d2-b548-23ea29d5dc24
 ## System Requirements
 * **OS:** Windows 10 (build 1903+) or Windows 11 (64-bit)
 * **Permissions:** Standard user supported; Administrator privileges recommended for direct NTFS MFT drive indexing
+
+---
+---
+
+<a id="persian"></a>
 <p align="left">
-  <a href="README.md"><img src="https://shields.io" alt="English"></a>
-  <a href="README.fa.md"><img src="https://shields.io" alt="فارسی"></a>
+  <a href="#english">🇺🇸 <b>English</b></a> &nbsp;|&nbsp; <a href="#persian">🇮🇷 <b>فارسی</b></a>
 </p>
 
 <div dir="rtl">
 
 # +Search
 
-**+Search** یک ابزار جستجوی فوق‌سریع و سبک فایل برای ویندوز است که با زبان Rust نوشته شده است (مصرف رم حدود `۳۰ تا ۸۰ مگابایت` در حالت آماده یا سیستم‌تری برای بیش از ۱ میلیون فایل و حدود `۱۷۰ مگابایت` در حالت فعال). این برنامه با ایندکس‌سازی مستقیم جدول اصلی فایل‌های NTFS (MFT)، اسکن سریع درایوهای FAT32/exFAT و رابط کاربری مدرن Fluent Glass با شتاب‌دهی سخت‌افزاری، میلیون‌ها فایل را در کسری از ثانیه همراه با پیش‌نمایش زنده رسانه و شخصی‌سازی عمیق جستجو می‌کند.
+<p dir="rtl">
+  <b dir="ltr">Search+</b> یک ابزار جستجوی فوق‌سریع و سبک فایل برای ویندوز است که با زبان <span dir="ltr">Rust</span> نوشته شده است (مصرف رم حدود <code>۳۰ تا ۸۰ مگابایت</code> در حالت آماده یا سیستم‌تری برای بیش از ۱ میلیون فایل و حدود <code>۱۷۰ مگابایت</code> در حالت فعال). این برنامه با ایندکس‌سازی مستقیم جدول اصلی فایل‌های <span dir="ltr">NTFS (MFT)</span>، اسکن سریع درایوهای <span dir="ltr">FAT32/exFAT</span> و رابط کاربری مدرن <span dir="ltr">Fluent Glass</span> با شتاب‌دهی سخت‌افزاری، میلیون‌ها فایل را در کسری از ثانیه همراه با پیش‌نمایش زنده رسانه و شخصی‌سازی عمیق جستجو می‌کند.
+</p>
 
 ---
 
