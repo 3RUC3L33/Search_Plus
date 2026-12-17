@@ -1,6 +1,5 @@
 <p align="right">
-  <a href="README.md"><img src="https://shields.io" alt="English"></a>
-  <a href="README.fa.md"><img src="https://shields.io" alt="فارسی"></a>
+  <a href="README.md">🇺🇸 <b>English</b></a> &nbsp;|&nbsp; <a href="README.fa.md">🇮🇷 <b>فارسی</b></a>
 </p>
 
 # Search+
