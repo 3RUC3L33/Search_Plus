@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search+ — Instant Windows File Search Utility in Rust</title>
+  <meta name="description" content="Search+ is an ultra-fast, lightweight Windows file search utility written in Rust with direct NTFS MFT indexing, live media previews, and Fluent Glass UI.">
+  <meta name="keywords" content="Search+, Windows file search, NTFS MFT, Rust, Everything alternative, Fluent Design, Windows 11 utility, file indexer, 3RUC3L33">
+  <meta name="author" content="3RUC3L33">
+  <link rel="canonical" href="https://github.io">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Search+ — Instant Windows File Search Utility">
+  <meta property="og:description" content="Search millions of files instantaneously with direct NTFS MFT indexing, live 512px media previews, and Fluent Glass UI (~30–80 MB RAM).">
+  <meta property="og:url" content="https://github.io">
+  <meta property="og:image" content="https://githubusercontent.com">
+
+  <!-- Structured Data for Google Rich Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Search+",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Ultra-fast, lightweight Windows file search utility written in Rust with direct NTFS MFT indexing, live media previews, and Fluent Glass UI.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "3RUC3L33",
+      "url": "https://github.com"
+    },
+    "downloadUrl": "https://github.com"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: rgba(255, 255, 255, 0.04);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #131b2e 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; padding: 3rem 0 2rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    h1 { font-size: 3rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1rem; }
+    .subtitle { max-width: 680px; margin: 0 auto 2rem; color: var(--muted); font-size: 1.15rem; }
+    .cta-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      padding: 0.8rem 1.6rem;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #05111a; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.08); }
+    .hero-img {
+      width: 100%;
+      border-radius: 14px;
+      margin: 2.5rem 0;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+    h2 { font-size: 1.8rem; margin: 3rem 0 1.25rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      backdrop-filter: blur(12px);
+    }
+    .card h3 { color: var(--accent); margin-bottom: 0.6rem; font-size: 1.15rem; }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { padding-left: 1.2rem; }
+    .card li { margin-bottom: 0.4rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .gallery img { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; background: var(--surface); border-radius: 10px; overflow: hidden; }
+    th, td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--accent); font-weight: 600; }
+    code { background: rgba(255, 255, 255, 0.1); padding: 0.2rem 0.45rem; border-radius: 5px; font-size: 0.9em; color: #e2e8f0; }
+    footer { text-align: center; margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Built in Rust • Open Source • Windows 10/11</span>
+      <h1>Search+</h1>
+      <p class="subtitle">
+        Find any file across millions of items in milliseconds. Direct disk indexing, live media previews, and a modern glass interface—all under 80 MB of idle RAM.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="https://github.com">Download Latest Release</a>
+        <a class="btn btn-secondary" href="https://github.com">View Source on GitHub</a>
+      </div>
+    </header>
+
+    <img class="hero-img" src="https://githubusercontent.com" alt="Search+ desktop interface">
+
+    <h2>Why Search+</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Instant Drive Indexing</h3>
+        <ul>
+          <li>Reads NTFS master tables directly to catalog drives in seconds.</li>
+          <li>Watches live file changes in the background without slowing down your PC.</li>
+          <li>Supports external USB drives (FAT32 and exFAT) alongside internal storage.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Media &amp; Grid Previews</h3>
+        <ul>
+          <li>Switch across six layouts from compact rows to large thumbnail grids.</li>
+          <li>Zoom smoothly up to 512px previews for photos, vectors, and videos.</li>
+          <li>Inspect file metadata and browse folder trees side by side.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Native Windows Integration</h3>
+        <ul>
+          <li>Launch directly from the Windows 11 right-click menu.</li>
+          <li>Uses around 30–75 MB RAM with near-zero CPU when minimized to tray.</li>
+          <li>Full English and Persian (RTL) support with five customizable themes.</li>
+        </ul>
+      </div>
+    </div>
+    <h2>Interface &amp; Themes</h2>
+    <div class="gallery">
+      <img src="assets/search-persian-rtl.png" alt="Right-to-left interface">
+      <img src="assets/settings.gif" alt="Theme customization">
+    </div>
+
+    <h2>Quick Controls</h2>
+    <div class="card">
+      <ul>
+        <li><code>Ctrl + Scroll</code> — Scale smoothly between list view and large thumbnails</li>
+        <li><code>Middle-Click + Drag</code> — Pan across wide tables or image grids</li>
+        <li><code>F2</code> / <code>Ctrl + C</code> — Rename or copy items directly in place</li>
+      </ul>
+    </div>
+
+    <footer>
+      <p>Open source under the MIT License • Built by <a href="https://github.com">3RUC3L33</a></p>
+    </footer>
+  </div>
+</body>
+</html>
